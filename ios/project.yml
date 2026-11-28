@@ -1,0 +1,28 @@
+name: FamaVPN
+options:
+  bundleIdPrefix: com.famavpn
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    CODE_SIGN_STYLE: Automatic
+    INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+
+targets:
+  FamaVPN:
+    type: application
+    platform: iOS
+    sources:
+      - path: FamaVPN
+        excludes:
+          - "Info.plist"
+          - "FamaVPN.entitlements"
+    info:
+      path: FamaVPN/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.famavpn.app
+        TARGETED_DEVICE_FAMILY: "1"
